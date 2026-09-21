@@ -43,17 +43,20 @@ export const portfolioImages: PortfolioImage[] = [
     alt: "Abstract ink and watercolor piece in warm browns and golds",
   },
   {
-    src: "/portfolio/bugs-2.jpg",
-    alt: "Watercolor specimen sheet of insects, including a hawk moth, monarch butterfly, and stag beetle",
+    src: "/portfolio/moths.png",
+    alt: "Watercolor specimen sheet of a hawk moth, a wall brown butterfly, and a red underwing butterfly",
   },
   {
-    src: "/portfolio/dragon-2.jpg",
-    alt: "Illustrated dragon-like sea creature in blues, greens, and reds",
+    src: "/portfolio/Fish.png",
+    alt: "Abstract ink and watercolor piece with a fish-like shape",
   },
-
   {
-    src: "/portfolio/gas-planet.jpg",
-    alt: "Abstract ink and watercolor piece in warm browns and golds",
+    src: "/portfolio/nautilus.png",
+    alt: "Illustration of nautilus internal anatomy in ink and watercolor",
+  },
+  {
+    src: "/portfolio/treasure-planet-1.png",
+    alt: "Abstract ink and watercolor piece with gold highlights in a circular shape",
   },
 ];
 

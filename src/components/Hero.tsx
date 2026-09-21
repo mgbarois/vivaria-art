@@ -38,7 +38,7 @@ function Hero() {
 
       <div className="h-[280px] w-[280px] flex-none sm:h-[320px] sm:w-[320px]">
         <img
-          src="/luna-moth.png"
+          src="/luna-enhanced-dark-bg.png"
           alt="Illustrated symmetrical moth artwork by Madeleine Barois"
           className="block h-full w-full object-contain drop-shadow-[0_18px_40px_rgba(0,0,0,0.45)]"
         />

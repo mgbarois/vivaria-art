@@ -17,8 +17,8 @@ function Portfolio() {
     <section id="portfolio" className="section">
       <h2>Portfolio</h2>
       <p className="mx-auto mb-8 max-w-[50ch] text-center">
-        A sample of original watercolor and ink pieces. See the full collection
-        on my Cara profile.
+        A sample of original watercolor and ink pieces. See more of my artwork
+        and illustrations on my Cara profile.
       </p>
 
       <div className="relative">

@@ -1,13 +1,22 @@
-import { shopEntries } from '../data/links.ts'
-import { ExternalLinkIcon } from './icons.tsx'
+import { shopEntries } from "../data/links.ts";
+import { ExternalLinkIcon } from "./icons.tsx";
 
 function Shop() {
   return (
     <section id="shop" className="section">
       <h2>Shop</h2>
+
       <p className="mx-auto mb-8 max-w-[50ch] text-center">
-        Find Vivaria art in a few different places, each with its own lineup.
+        {/* <h4>Online shops</h4> */}
+        Many of my pieces are available as print-on-demand products in my online
+        shops:
       </p>
+      {/* <iframe
+        src="https://widgets.sociablekit.com/etsy-shop/iframe/25715817"
+        frameborder="0"
+        width="100%"
+        height="1000px"
+      ></iframe> */}
       <div className="grid grid-cols-1 gap-5 sm:grid-cols-2">
         {shopEntries.map((entry) =>
           entry.ready ? (
@@ -47,8 +56,42 @@ function Shop() {
           ),
         )}
       </div>
+      {/* <div className="flex gap-8 items-center justify-around text-pretty"> */}
+      <p className="mx-auto mb-8 max-w-[70ch] text-center mt-10">
+        <h4>Market stands</h4>
+        I've started selling home-printed pieces and products at local markets
+        in Berlin. Follow me on{" "}
+        <a
+          href="https://www.instagram.com/vivaria.art/"
+          target="_blank"
+          rel="noreferrer"
+          className="text-accent hover:underline"
+        >
+          Instagram
+        </a>{" "}
+        to find out when and where I might be next.
+      </p>
+      <p className="mx-auto max-w-[70ch] text-center">
+        <h4>Custom orders</h4>If any specific pieces catch your eye, feel free
+        to reach out to me on{" "}
+        <a
+          href="https://www.instagram.com/vivaria.art/"
+          target="_blank"
+          rel="noreferrer"
+          className="text-accent hover:underline"
+        >
+          Instagram
+        </a>{" "}
+        or via the{" "}
+        <a href="#contact" className="text-accent hover:underline">
+          {" "}
+          contact form
+        </a>{" "}
+        below for any custom artwork requests.
+      </p>
+      {/* </div> */}
     </section>
-  )
+  );
 }
 
-export default Shop
+export default Shop;

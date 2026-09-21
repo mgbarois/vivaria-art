@@ -21,7 +21,7 @@ function Header() {
           onClick={() => setMenuOpen(false)}
         >
           <img
-            src="/logo.png"
+            src="/luna-enhanced-dark-bg.png"
             alt="Vivaria logo"
             width={36}
             height={36}
