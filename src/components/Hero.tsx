@@ -7,7 +7,7 @@ export default function Hero() {
           <h1>
             Curiosities from
             <br />
-            <em>the natural world</em>
+            the natural world
           </h1>
           <p>
             Illustrated goods inspired by the natural world, and all the weird

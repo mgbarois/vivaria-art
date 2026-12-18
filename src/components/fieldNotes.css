@@ -52,7 +52,7 @@
 .journal-controls .observation small { text-align: center; }
 .journal-controls .observation small, .inspiration .observation small { color: #c3d6c6; }
 .journal-controls .observation-place svg, .inspiration .observation-place svg { color: var(--gold); }
-.journal .journal-link { display: inline-block; padding: 11px 22px; border-radius: 32px; color: var(--cream); background: var(--green); }
+.journal .journal-link { display: inline-block; padding: 11px 22px; border-radius: var(--button-radius); color: var(--cream); background: var(--green); }
 .journal .journal-link:hover { color: white; background: #315343; }
 body:has(.journal dialog[open]) { overflow: hidden; }
 .journal dialog { margin: auto; background: transparent; color: var(--cream); width: min(94vw, 1024px); max-height: 94dvh; }
