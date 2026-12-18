@@ -7,7 +7,7 @@ export default function Header(){
   const Icon=open?CloseIcon:MenuIcon
   return <header onKeyDown={e=>{if(e.key==='Escape')setOpen(false)}}>
     <div className="wrap bar">
-      <a href="/#top" onClick={()=>setOpen(false)}><img src="/logo.png" width="128" alt="Vivaria"/></a>
+      <a href="/#top" onClick={()=>setOpen(false)}><img src="/branding/logo.png" width="128" alt="Vivaria"/></a>
       <nav className={open?'shown':''} onClick={()=>setOpen(false)}>
         <a href="/#shop">Shop</a>
         <a href="/#field-notes">Inspiration</a>

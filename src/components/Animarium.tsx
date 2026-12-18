@@ -4,12 +4,12 @@ export default function Animarium() {
       <div className="wrap">
         <img
           className="deck"
-          src="/animarium-cards.png"
+          src="/animarium/animarium-cards.png"
           alt="A fan of Animarium reflection cards with illustrated animals and green botanical backs"
         />
         <div>
           <div className="deck-brand">
-            <img src="/animarium-logo.svg" alt="" width="50" height="50" />
+            <img src="/animarium/animarium-logo.svg" alt="" width="50" height="50" />
             Animarium
             <span>Coming soon</span>
           </div>

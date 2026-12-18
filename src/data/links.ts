@@ -53,49 +53,49 @@ export const products: Product[] = [
     description:
       "Rectangular hinged steel tins for storing essentials or other small items",
     images: [
-      { src: "/tins.jpg", alt: "All-purpose tins" },
+      { src: "/products/tins.jpg", alt: "All-purpose tins" },
       {
-        src: "/tins-front.jpg",
+        src: "/products/tins-front.jpg",
         alt: "Tin front view",
       },
       {
-        src: "/tins-side.jpg",
+        src: "/products/tins-side.jpg",
         alt: "Tin side",
       },
       {
-        src: "/tins-inside.jpg",
+        src: "/products/tins-inside.jpg",
         alt: "Tin inside view",
       },
       {
-        src: "/tins-back.jpg",
+        src: "/products/tins-back.jpg",
         alt: "Tin back view",
       },
       {
-        src: "/tin-1.jpg",
+        src: "/products/tin-1.jpg",
         alt: "Tin design",
       },
       {
-        src: "/tin-2.jpg",
+        src: "/products/tin-2.jpg",
         alt: "Tin design",
       },
       {
-        src: "/tin-3.jpg",
+        src: "/products/tin-3.jpg",
         alt: "Tin design",
       },
       {
-        src: "/tin-4.jpg",
+        src: "/products/tin-4.jpg",
         alt: "Tin design",
       },
       {
-        src: "/tin-5.jpg",
+        src: "/products/tin-5.jpg",
         alt: "Tin design",
       },
       {
-        src: "/tin-6.jpg",
+        src: "/products/tin-6.jpg",
         alt: "Tin design",
       },
       {
-        src: "/tin-7.jpg",
+        src: "/products/tin-7.jpg",
         alt: "Tin design",
       },
     ],
@@ -107,17 +107,17 @@ export const products: Product[] = [
     category: "Bags & Containers",
     description: "Small circular steel tins for cosmetic essentials",
     images: [
-      { src: "/tins-round.jpg", alt: "Round cosmetic tins" },
+      { src: "/products/tins-round.jpg", alt: "Round cosmetic tins" },
       {
-        src: "/tins-round-side.jpg",
+        src: "/products/tins-round-side.jpg",
         alt: "Side view of round cosmetic tins",
       },
       {
-        src: "/tins-round-inside.jpg",
+        src: "/products/tins-round-inside.jpg",
         alt: "Inside view of round cosmetic tins",
       },
       {
-        src: "/tins-round-back.jpg",
+        src: "/products/tins-round-back.jpg",
         alt: "Back view of round cosmetic tins",
       },
       // TODO  - Picture with full tin
@@ -131,25 +131,25 @@ export const products: Product[] = [
     description:
       "Set of compact travel essentials (pouch, all-purpose tin, and round cosmetic tin)",
     images: [
-      { src: "/travel-kit-1.jpg", alt: "Travel kit" },
+      { src: "/products/travel-kit-1.jpg", alt: "Travel kit" },
       {
-        src: "/travel-kit-5.jpg",
+        src: "/products/travel-kit-5.jpg",
         alt: "Travel kit",
       },
       {
-        src: "/travel-kit-6.jpg",
+        src: "/products/travel-kit-6.jpg",
         alt: "Travel kit",
       },
       {
-        src: "/travel-kit-mixed.jpg",
+        src: "/products/travel-kit-mixed.jpg",
         alt: "Travel kit",
       },
       {
-        src: "/travel-kit-2.jpg",
+        src: "/products/travel-kit-2.jpg",
         alt: "Travel kit",
       },
       {
-        src: "/travel-kit-3.jpg",
+        src: "/products/travel-kit-3.jpg",
         alt: "Travel kit",
       },
     ],
@@ -162,50 +162,50 @@ export const products: Product[] = [
     description:
       "Canvas travel pouch / cosmetic bag / pencil case with zipper closure",
     images: [
-      { src: "/pouch-spume.jpg", alt: "Pouch" },
+      { src: "/products/pouch-spume.jpg", alt: "Pouch" },
       {
-        src: "/pouch-spume-1.jpg",
+        src: "/products/pouch-spume-1.jpg",
         alt: "Pouch at scale",
         sold: true,
       },
       {
-        src: "/pouch-spume-top.jpg",
+        src: "/products/pouch-spume-top.jpg",
         alt: "Pouch top view",
       },
       {
-        src: "/pouch-spume-bottom.jpg",
+        src: "/products/pouch-spume-bottom.jpg",
         alt: "Pouch bottom view",
       },
       {
-        src: "/pouch-1.jpg",
+        src: "/products/pouch-1.jpg",
         alt: "Pouch design",
       },
       {
-        src: "/pouches-1.jpg",
+        src: "/products/pouches-1.jpg",
         alt: "Pouch design",
       },
       {
-        src: "/pouches-3.jpg",
+        src: "/products/pouches-3.jpg",
         alt: "Pouch design",
       },
       {
-        src: "/pouches-4.jpg",
+        src: "/products/pouches-4.jpg",
         alt: "Pouch design",
       },
       {
-        src: "/pouches-5.jpg",
+        src: "/products/pouches-5.jpg",
         alt: "Pouch design",
       },
       {
-        src: "/pouches-6.jpg",
+        src: "/products/pouches-6.jpg",
         alt: "Pouch design",
       },
       {
-        src: "/pouches-7.jpg",
+        src: "/products/pouches-7.jpg",
         alt: "Pouch design",
       },
       {
-        src: "/pouches-8.jpg",
+        src: "/products/pouches-8.jpg",
         alt: "Pouch design",
       },
     ],
@@ -234,53 +234,53 @@ export const products: Product[] = [
 
     images: [
       {
-        src: "/matted-prints-1.jpg",
+        src: "/products/matted-prints-1.jpg",
         alt: "Front view of matted prints",
       },
 
       {
-        src: "/matted-prints-2.jpg",
+        src: "/products/matted-prints-2.jpg",
         alt: "Side view of matted prints",
       },
       {
-        src: "/matted-prints-3.jpg",
+        src: "/products/matted-prints-3.jpg",
         alt: "Closeup view of matted prints",
       },
       {
-        src: "/matted-prints-back.jpeg",
+        src: "/products/matted-prints-back.jpeg",
         alt: "Back view of matted prints",
       },
-      { src: "/matted-print-5.jpg", alt: "Matted print" },
+      { src: "/products/matted-print-5.jpg", alt: "Matted print" },
       {
-        src: "/matted-print-1.jpg",
-        alt: "Back view of matted prints",
-      },
-      {
-        src: "/matted-print-2.jpg",
+        src: "/products/matted-print-1.jpg",
         alt: "Back view of matted prints",
       },
       {
-        src: "/matted-print-3.jpg",
+        src: "/products/matted-print-2.jpg",
         alt: "Back view of matted prints",
       },
       {
-        src: "/matted-print-4.jpg",
+        src: "/products/matted-print-3.jpg",
         alt: "Back view of matted prints",
       },
       {
-        src: "/matted-print-5.jpg",
+        src: "/products/matted-print-4.jpg",
         alt: "Back view of matted prints",
       },
       {
-        src: "/matted-print-6.jpg",
+        src: "/products/matted-print-5.jpg",
         alt: "Back view of matted prints",
       },
       {
-        src: "/matted-print-7.jpg",
+        src: "/products/matted-print-6.jpg",
         alt: "Back view of matted prints",
       },
       {
-        src: "/matted-print-8.jpg",
+        src: "/products/matted-print-7.jpg",
+        alt: "Back view of matted prints",
+      },
+      {
+        src: "/products/matted-print-8.jpg",
         alt: "Back view of matted prints",
       },
     ],
@@ -293,23 +293,23 @@ export const products: Product[] = [
     description: "Pack of illustrated greeting cards (6 or 12) with envelopes",
     images: [
       {
-        src: "/cards-3.jpg",
+        src: "/products/cards-3.jpg",
         alt: "Greeting cards",
       },
       {
-        src: "/cards-1.jpg",
+        src: "/products/cards-1.jpg",
         alt: "Greeting cards",
       },
       {
-        src: "/card-1.jpg",
+        src: "/products/card-1.jpg",
         alt: "Greeting card front",
       },
       {
-        src: "/card-2.jpg",
+        src: "/products/card-2.jpg",
         alt: "Greeting card back",
       },
       {
-        src: "/card-3.jpg",
+        src: "/products/card-3.jpg",
         alt: "Greeting card inside",
       },
     ],
@@ -322,29 +322,29 @@ export const products: Product[] = [
     description: "Pack of illustrated greeting cards (6 or 12) with envelopes",
     images: [
       {
-        src: "/creature-card.jpg",
+        src: "/products/creature-card.jpg",
         alt: "Creature cards",
       },
       {
-        src: "/creature-cards.jpg",
+        src: "/products/creature-cards.jpg",
         alt: "Creature cards",
       },
 
       {
-        src: "/creature-card-1.jpg",
+        src: "/products/creature-card-1.jpg",
         alt: "Creature card closeup",
       },
 
       {
-        src: "/creature-card-2.jpg",
+        src: "/products/creature-card-2.jpg",
         alt: "Creature card  front",
       },
       {
-        src: "/creature-card-3.jpg",
+        src: "/products/creature-card-3.jpg",
         alt: "Creature card back",
       },
       {
-        src: "/creature-card-4.jpg",
+        src: "/products/creature-card-4.jpg",
         alt: "Creature card inside",
       },
     ],
@@ -357,28 +357,28 @@ export const products: Product[] = [
     description: "Hand-printed (Direct-To-Film) cotton tote bags",
     images: [
       {
-        src: "/tote-1.jpg",
+        src: "/products/tote-1.jpg",
         alt: "Tote bags",
       },
 
       {
-        src: "/tote-3.jpg",
+        src: "/products/tote-3.jpg",
         alt: "Tote bag",
       },
       {
-        src: "/tote-4.jpg",
+        src: "/products/tote-4.jpg",
         alt: "Tote bag",
       },
       {
-        src: "/tote-5.jpg",
+        src: "/products/tote-5.jpg",
         alt: "Tote bag",
       },
       {
-        src: "/tote-6.jpg",
+        src: "/products/tote-6.jpg",
         alt: "Tote bag",
       },
       {
-        src: "/tote-7.jpg",
+        src: "/products/tote-7.jpg",
         alt: "Tote bag",
       },
     ],
@@ -391,11 +391,11 @@ export const products: Product[] = [
     description: "Bookmarks with abstract illustrations",
     images: [
       {
-        src: "/bookmarks.jpg",
+        src: "/products/bookmarks.jpg",
         alt: "Bookmarks",
       },
       {
-        src: "/bookmark.jpg",
+        src: "/products/bookmark.jpg",
         alt: "Bookmark",
       },
     ],
@@ -408,31 +408,31 @@ export const products: Product[] = [
     description: "Pack of 6 aquatic life stickers",
     images: [
       {
-        src: "/stickers-aquatic-life.jpg",
+        src: "/products/stickers-aquatic-life.jpg",
         alt: "Aquatic life stickers",
       },
       {
-        src: "/stickers-fish.jpg",
+        src: "/products/stickers-fish.jpg",
         alt: "Aquatic life stickers",
       },
       {
-        src: "/stickers-jelly.jpg",
+        src: "/products/stickers-jelly.jpg",
         alt: "Aquatic life stickers",
       },
       {
-        src: "/stickers-algae-1.jpg",
+        src: "/products/stickers-algae-1.jpg",
         alt: "Aquatic life stickers",
       },
       {
-        src: "/stickers-algae-2.jpg",
+        src: "/products/stickers-algae-2.jpg",
         alt: "Aquatic life stickers",
       },
       {
-        src: "/stickers-bull-kelp-2.jpg",
+        src: "/products/stickers-bull-kelp-2.jpg",
         alt: "Aquatic life stickers",
       },
       {
-        src: "/stickers-bull-kelp-1.jpg",
+        src: "/products/stickers-bull-kelp-1.jpg",
         alt: "Aquatic life stickers",
       },
     ],
@@ -445,19 +445,19 @@ export const products: Product[] = [
     description: "Art print with black wood frame and plexiglass (10x15cm)",
     images: [
       {
-        src: "/framed-print-black-10x15.jpeg",
+        src: "/products/framed-print-black-10x15.jpeg",
         alt: "Framed prints (black 10x15cm)",
       },
       {
-        src: "/framed-print-black-10x15-front.jpg",
+        src: "/products/framed-print-black-10x15-front.jpg",
         alt: "Framed prints (black 10x15cm)",
       },
       {
-        src: "/framed-print-black-10x15-side.jpg",
+        src: "/products/framed-print-black-10x15-side.jpg",
         alt: "Framed prints (black 10x15cm)",
       },
       {
-        src: "/framed-print-black-10x15-back.jpg",
+        src: "/products/framed-print-black-10x15-back.jpg",
         alt: "Framed prints (black 10x15cm)",
       },
     ],
@@ -471,36 +471,32 @@ export const products: Product[] = [
     category: "Prints & Paper goods",
     description: "Art print with dark wood frame and glass (10x10cm)",
     images: [
-      // {
-      //   src: "/dark-wood-frame-frog.jpg",
-      //   alt: "Framed print with frog",
-      // },
       {
-        src: "/dark-wood-frame-frog-perspective.jpg",
+        src: "/products/dark-wood-frame-frog-perspective.jpg",
         alt: "Framed print perspective view",
       },
       {
-        src: "/dark-wood-frame-side.jpg",
+        src: "/products/dark-wood-frame-side.jpg",
         alt: "Framed print side view",
       },
       {
-        src: "/dark-wood-frame-back.jpg",
+        src: "/products/dark-wood-frame-back.jpg",
         alt: "Framed print back view",
       },
       {
-        src: "/dark-wood-frame-chantrelle.jpg",
+        src: "/products/dark-wood-frame-chantrelle.jpg",
         alt: "Framed print with chantrelle mushroom",
       },
       {
-        src: "/dark-wood-frame-fish.jpg",
+        src: "/products/dark-wood-frame-fish.jpg",
         alt: "Framed print with chantrelle mushroom",
       },
       {
-        src: "/dark-wood-frame-treasure-planet-1.jpg",
+        src: "/products/dark-wood-frame-treasure-planet-1.jpg",
         alt: "Framed print with treasure planet",
       },
       {
-        src: "/dark-wood-frame-treasure-planet-2.jpg",
+        src: "/products/dark-wood-frame-treasure-planet-2.jpg",
         alt: "Framed print with treasure planet",
       },
     ],
@@ -516,15 +512,15 @@ export const products: Product[] = [
       "Art print with stained pinewood inset frame and no glass (12x12cm)",
     images: [
       {
-        src: "/frame-pine.jpeg",
+        src: "/products/frame-pine.jpeg",
         alt: "Framed print front view",
       },
       {
-        src: "/frame-pine-side.jpg",
+        src: "/products/frame-pine-side.jpg",
         alt: "Framed print side view",
       },
       {
-        src: "/frame-pine-back.jpg",
+        src: "/products/frame-pine-back.jpg",
         alt: "Framed print back view",
       },
     ],
@@ -538,19 +534,19 @@ export const products: Product[] = [
     description: "Set 6 small round wooden fridge magnets",
     images: [
       {
-        src: "/magnets-wood.jpg",
+        src: "/products/magnets-wood.jpg",
         alt: "Wood magnets",
       },
       {
-        src: "/magnet-wood-1.jpg",
+        src: "/products/magnet-wood-1.jpg",
         alt: "Wood magnets",
       },
       {
-        src: "/magnets-wood-side.jpg",
+        src: "/products/magnets-wood-side.jpg",
         alt: "Wood magnets",
       },
       {
-        src: "/magnets-wood-back.jpg",
+        src: "/products/magnets-wood-back.jpg",
         alt: "Wood magnets",
       },
     ],
@@ -564,15 +560,15 @@ export const products: Product[] = [
     description: "Small round black plastic fridge magnets",
     images: [
       {
-        src: "/magnets-plastic-1.jpg",
+        src: "/products/magnets-plastic-1.jpg",
         alt: "Plastic magnets",
       },
       {
-        src: "/magnets-plastic-2.jpg",
+        src: "/products/magnets-plastic-2.jpg",
         alt: "Plastic magnets",
       },
       {
-        src: "/magnets-plastic-3.jpg",
+        src: "/products/magnets-plastic-3.jpg",
         alt: "Plastic magnets",
       },
     ],
@@ -586,15 +582,15 @@ export const products: Product[] = [
     description: "Fine kiss-cut magnetic vinyl fridge decor",
     images: [
       {
-        src: "/magnets-kisscut.jpg",
+        src: "/products/magnets-kisscut.jpg",
         alt: "Kiss-cut magnets",
       },
       {
-        src: "/magnets-kisscut-front.jpg",
+        src: "/products/magnets-kisscut-front.jpg",
         alt: "Kiss-cut magnets",
       },
       {
-        src: "/magnets-kisscut-back.jpg",
+        src: "/products/magnets-kisscut-back.jpg",
         alt: "Kiss-cut magnets",
       },
     ],
@@ -607,16 +603,16 @@ export const products: Product[] = [
     description: "Set of 9 round vinyl stickers",
     images: [
       {
-        src: "/stickers-celestial.jpg",
+        src: "/products/stickers-celestial.jpg",
         alt: "Round stickers",
       },
 
       {
-        src: "/stickers-celestial-front.jpg",
+        src: "/products/stickers-celestial-front.jpg",
         alt: "Round stickers",
       },
       {
-        src: "/stickers-celestial-back.jpg",
+        src: "/products/stickers-celestial-back.jpg",
         alt: "Round stickers",
       },
     ],
@@ -630,24 +626,24 @@ export const products: Product[] = [
     description: "Set of 4 sturdy fantastical vinyl stickers",
     images: [
       {
-        src: "/stickers-creature.jpg",
+        src: "/products/stickers-creature.jpg",
         alt: "Fantasy stickers",
       },
 
       {
-        src: "/stickers-creature-fish.jpg",
+        src: "/products/stickers-creature-fish.jpg",
         alt: "Fantasy stickers",
       },
       {
-        src: "/stickers-creature-fungus.jpg",
+        src: "/products/stickers-creature-fungus.jpg",
         alt: "Fantasy stickers",
       },
       {
-        src: "/stickers-creature-dragon.jpg",
+        src: "/products/stickers-creature-dragon.jpg",
         alt: "Fantasy stickers",
       },
       {
-        src: "/stickers-creature-chantrelle.jpg",
+        src: "/products/stickers-creature-chantrelle.jpg",
         alt: "Fantasy stickers",
       },
     ],
@@ -661,96 +657,96 @@ export const products: Product[] = [
     description: "Second-hand sweaters enhanced with creature designs",
     images: [
       {
-        src: "/sweaters.jpg",
+        src: "/products/sweaters.jpg",
         alt: "Upcycled sweaters",
       },
       {
-        src: "/sweater-fish-black-hoodie-m.jpg",
+        src: "/products/sweater-fish-black-hoodie-m.jpg",
         alt: "Upcycled sweaters",
       },
       {
-        src: "/sweater-fish-black-hoodie-m-closeup.jpg",
-        alt: "Upcycled sweaters",
-      },
-
-      {
-        src: "/sweater-butterflies-gray-m.jpg",
-        alt: "Upcycled sweaters",
-        sold: true,
-      },
-      {
-        src: "/sweater-butterflies-gray-m-closeup.jpg",
-        alt: "Upcycled sweaters",
-        sold: true,
-      },
-      {
-        src: "/sweater-fish-gray-m.jpg",
-        alt: "Upcycled sweaters",
-        sold: true,
-      },
-      {
-        src: "/sweater-fish-gray-m-closeup.jpg",
-        alt: "Upcycled sweaters",
-        sold: true,
-      },
-      {
-        src: "/sweater-frog-black-m.jpg",
+        src: "/products/sweater-fish-black-hoodie-m-closeup.jpg",
         alt: "Upcycled sweaters",
       },
 
       {
-        src: "/sweater-frog-black-m-closeup.jpg",
+        src: "/products/sweater-butterflies-gray-m.jpg",
+        alt: "Upcycled sweaters",
+        sold: true,
+      },
+      {
+        src: "/products/sweater-butterflies-gray-m-closeup.jpg",
+        alt: "Upcycled sweaters",
+        sold: true,
+      },
+      {
+        src: "/products/sweater-fish-gray-m.jpg",
+        alt: "Upcycled sweaters",
+        sold: true,
+      },
+      {
+        src: "/products/sweater-fish-gray-m-closeup.jpg",
+        alt: "Upcycled sweaters",
+        sold: true,
+      },
+      {
+        src: "/products/sweater-frog-black-m.jpg",
+        alt: "Upcycled sweaters",
+      },
+
+      {
+        src: "/products/sweater-frog-black-m-closeup.jpg",
         alt: "Upcycled sweaters",
       },
       {
-        src: "/sweater-frog-gray-m.jpg",
+        src: "/products/sweater-frog-gray-m.jpg",
         alt: "Upcycled sweaters",
         sold: true,
       },
 
       {
-        src: "/sweater-frog-gray-m-closeup.jpg",
+        src: "/products/sweater-frog-gray-m-closeup.jpg",
         alt: "Upcycled sweaters",
         sold: true,
       },
       {
-        src: "/sweater-jelly-green-m.jpg",
+        src: "/products/sweater-jelly-green-m.jpg",
         alt: "Upcycled sweaters",
       },
       {
-        src: "/sweater-jelly-green-m-closeup.jpg",
+        src: "/products/sweater-jelly-green-m-closeup.jpg",
         alt: "Upcycled sweaters",
       },
 
       {
-        src: "/sweater-monarch-green-l.jpg",
+        src: "/products/sweater-monarch-green-l.jpg",
         alt: "Upcycled sweaters",
       },
       {
-        src: "/sweater-monarch-navy-s.jpg",
+        src: "/products/sweater-monarch-navy-s.jpg",
         alt: "Upcycled sweaters",
       },
       {
-        src: "/sweater-monarch-navy-s-closeup.jpg",
+        src: "/products/sweater-monarch-navy-s-closeup.jpg",
         alt: "Upcycled sweaters",
       },
       {
-        src: "/sweater-moth-brown-hoodie-m.jpg",
-        alt: "Upcycled sweaters",
-        sold: true,
-      },
-      {
-        src: "/sweater-moth-brown-hoodie-m-closeup.jpg",
+        src: "/products/sweater-moth-brown-hoodie-m.jpg",
         alt: "Upcycled sweaters",
         sold: true,
       },
       {
-        src: "/sweater-salamander-green-l.jpg",
+        src: "/products/sweater-moth-brown-hoodie-m-closeup.jpg",
+        alt: "Upcycled sweaters",
+        sold: true,
+      },
+      {
+        src: "/products/sweater-salamander-green-l.jpg",
         alt: "Upcycled sweaters",
       },
 
       {
-        src: "/sweater-salamander-green-l-closeup.jpg",
+        src: "/products/sweater-salamander-green-l-closeup.jpg",
         alt: "Upcycled sweaters",
       },
     ],
@@ -761,7 +757,7 @@ export const products: Product[] = [
     name: "Planetary tote",
     category: "Bags & Containers",
     description: "Navy tote with three planets",
-    images: [{ src: "/product-3.jpg", cutout: true, alt: "Planetary tote" }],
+    images: [{ src: "/products/product-3.jpg", cutout: true, alt: "Planetary tote" }],
     url: "https://www.etsy.com/de-en/listing/4568358216/abstract-watercolor-planet-triptych-tote",
     themes: ["Celestial", "Abstract", "Microbial", "Geological"],
     shipping: "worldwide",
@@ -771,7 +767,7 @@ export const products: Product[] = [
     category: "Prints & Paper goods",
     description: "Set of 5 illustrated cards",
     images: [
-      { src: "/sticker-1.jpg", cutout: true, alt: "Miniature landscapes" },
+      { src: "/products/sticker-1.jpg", cutout: true, alt: "Miniature landscapes" },
     ],
     url: "https://www.etsy.com/de-en/listing/4568385239/abstract-watercolor-natural-topography",
     themes: ["Abstract", "Microbial", "Geological", "Aquatic"],
@@ -783,7 +779,7 @@ export const products: Product[] = [
     category: "Clothing",
     description: "Black tee with a luna moth print",
     images: [
-      { src: "/product-1.jpg", cutout: true, alt: "Luna moth T-shirt" },
+      { src: "/products/product-1.jpg", cutout: true, alt: "Luna moth T-shirt" },
       {
         src: "/protected/luna.webp",
         cutout: true,
@@ -800,7 +796,7 @@ export const products: Product[] = [
     description: "Green and blue contours with a front zip pocket",
     images: [
       {
-        src: "/etsy/4577475666.jpg",
+        src: "/products/etsy/4577475666.jpg",
         alt: "Ocean Topography backpack",
         cutout: true,
       },
@@ -815,7 +811,7 @@ export const products: Product[] = [
     description:
       "Water-resistant polyester with a laptop compartment and ergonomic straps",
     images: [
-      { src: "/etsy/4576751409.jpg", alt: "Map print backpack", cutout: true },
+      { src: "/products/etsy/4576751409.jpg", alt: "Map print backpack", cutout: true },
     ],
     url: "https://www.etsy.com/de-en/listing/4576751409/backpack",
     themes: ["Abstract", "Geological", "Microbial"],
@@ -825,7 +821,7 @@ export const products: Product[] = [
     name: "Goldrush",
     category: "Prints & Paper goods",
     description: "Canvas print in deep blue, teal and gold",
-    images: [{ src: "/etsy/4577436083.jpg", alt: "Goldrush", cutout: true }],
+    images: [{ src: "/products/etsy/4577436083.jpg", alt: "Goldrush", cutout: true }],
     url: "https://www.etsy.com/de-en/listing/4577436083/goldrush-canvas-art-print",
     themes: ["Abstract", "Geological", "Microbial"],
     shipping: "worldwide",
@@ -835,7 +831,7 @@ export const products: Product[] = [
     category: "Prints & Paper goods",
     description: "Canvas print with mirrored patterns in rust and ochre",
     images: [
-      { src: "/etsy/4577459268.jpg", alt: "Autumn Leaves", cutout: true },
+      { src: "/products/etsy/4577459268.jpg", alt: "Autumn Leaves", cutout: true },
     ],
     url: "https://www.etsy.com/de-en/listing/4577459268/autumn-leaves-canvas-art-print",
     themes: ["Abstract", "Geological", "Microbial", "Botanical"],
@@ -847,7 +843,7 @@ export const products: Product[] = [
     description: "Heavyweight unisex crewneck with three wing studies",
     images: [
       {
-        src: "/etsy/4577700119.jpg",
+        src: "/products/etsy/4577700119.jpg",
         alt: "Hawk moth & butterflies T-shirt",
         cutout: true,
       },
@@ -862,7 +858,7 @@ export const products: Product[] = [
     description: "Heavyweight unisex crewneck with a trailing jellyfish",
     images: [
       {
-        src: "/etsy/4576372318.jpg",
+        src: "/products/etsy/4576372318.jpg",
         alt: "Blue jellyfish T-shirt",
         cutout: true,
       },
@@ -876,7 +872,7 @@ export const products: Product[] = [
     category: "Bags & Containers",
     description: "Dark organic cotton tote with a single ocean planet",
     images: [
-      { src: "/etsy/4568374653.jpg", alt: "Ocean Planet tote", cutout: true },
+      { src: "/products/etsy/4568374653.jpg", alt: "Ocean Planet tote", cutout: true },
     ],
     url: "https://www.etsy.com/de-en/listing/4568374653/ocean-planet-circle-dark-organic-cotton",
     themes: ["Aquatic", "Celestial", "Abstract", "Geological", "Microbial"],
@@ -888,7 +884,7 @@ export const products: Product[] = [
     description: "Six round watercolour planets on one sheet",
     images: [
       {
-        src: "/etsy/4568346542.jpg",
+        src: "/products/etsy/4568346542.jpg",
         alt: "Colourful planets sticker sheet",
         cutout: false,
       },
@@ -903,7 +899,7 @@ export const products: Product[] = [
     description: "Six illustrations including a frog, beetle and butterfly",
     images: [
       {
-        src: "/etsy/4566879291.jpg",
+        src: "/products/etsy/4566879291.jpg",
         alt: "Pond dwellers sticker sheet",
         cutout: false,
       },

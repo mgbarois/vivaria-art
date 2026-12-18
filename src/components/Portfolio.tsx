@@ -38,7 +38,7 @@ export default function Portfolio() {
           alt="Three painted butterfly and moth studies"
         />
         <img
-          src="/sticker-3.jpg"
+          src="/products/sticker-3.jpg"
           loading="lazy"
           alt="The three studies as individual stickers"
         />

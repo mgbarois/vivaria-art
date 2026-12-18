@@ -12,3 +12,6 @@ dist-ssr
 /storefront/portfolio/
 /storefront/field-notes/
 /storefront/luna.png
+
+# Local media archive
+/unused/

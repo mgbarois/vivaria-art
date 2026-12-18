@@ -7,7 +7,7 @@ export default function Blurb() {
       <div className="wrap artist-bio">
         <figure>
           <img
-            src="/madeleine-barois-gregcliffordimagery.jpg"
+            src="/about/madeleine-barois-gregcliffordimagery.jpg"
             width={1000}
             height={1500}
             loading="lazy"

@@ -7,7 +7,7 @@ import { observations } from '../src/data/fieldNotes.ts'
 
 const root = 'storefront'
 const output = join(root, 'protected')
-const logo = join(root, 'logo.png')
+const logo = join(root, 'branding', 'logo.png')
 const artist = 'Madeleine Barois'
 const rights = '© Madeleine Barois — Vivaria Art & Designs. All rights reserved.'
 const inputs = [logo, fileURLToPath(import.meta.url)]

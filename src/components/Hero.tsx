@@ -27,7 +27,7 @@ export default function Hero() {
       </svg> */}
           <img
             draggable={false}
-            src="/hero-moth.webp"
+            src="/hero/hero-moth.webp"
             alt="Madeleine’s green luna moth with overlapping translucent wings"
           />
           <figcaption>
