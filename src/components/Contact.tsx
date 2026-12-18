@@ -36,77 +36,30 @@ function Contact() {
   }
 
   return (
-    <section id="contact" className="section text-center">
-      <h2>Get in touch</h2>
-      <p className="mx-auto mb-6 max-w-[50ch]">
-        Questions, custom orders, collaborations, or just want to say hi? I'd be
-        happy to hear from you :)
-      </p>
+    <section id="contact" aria-labelledby="contact-title">
+      <h2 id="contact-title">Get in touch</h2>
+      <p>Have a question, a custom order in mind or an idea for a collaboration? I’d love to hear from you.</p>
 
-      {!configured && (
-        <p className="mx-auto mb-6 max-w-[50ch] rounded-[14px] border border-border bg-forest px-5 py-4 text-[0.9rem]">
-          The contact form isn't wired up yet. Sign up at{" "}
-          <a href="https://formspree.io" target="_blank" rel="noreferrer">
-            formspree.io
-          </a>
-          , create a form, and add its ID to a <code>.env</code> file as{" "}
-          <code>VITE_FORMSPREE_ID</code> (see <code>.env.example</code>).
-        </p>
-      )}
-
-      {status === "sent" ? (
-        <p className="font-semibold text-paper">
+      {!configured ? <a href="https://www.instagram.com/vivaria.art" target="_blank" rel="noopener noreferrer">Message me on Instagram ↗</a> : status === "sent" ? (
+        <p role="status">
           Thanks for reaching out! I'll get back to you soon.
         </p>
       ) : (
-        <form
-          className="mx-auto flex max-w-[480px] flex-col gap-2 text-left"
-          onSubmit={handleSubmit}
-        >
-          <label
-            htmlFor="name"
-            className="mt-3 text-[0.85rem] font-semibold text-paper"
-          >
+        <form className="artist-form" onSubmit={handleSubmit}>
+          <label>
             Name
+            <input name="name" autoComplete="name" required />
           </label>
-          <input
-            id="name"
-            name="name"
-            type="text"
-            required
-            className="rounded-lg border border-border bg-forest px-[0.8rem] py-[0.65rem] font-body text-paper focus:outline-2 focus:outline-accent focus:outline-offset-1"
-          />
-
-          <label
-            htmlFor="email"
-            className="mt-3 text-[0.85rem] font-semibold text-paper"
-          >
+          <label>
             Email
+            <input name="email" type="email" autoComplete="email" required />
           </label>
-          <input
-            id="email"
-            name="email"
-            type="email"
-            required
-            className="rounded-lg border border-border bg-forest px-[0.8rem] py-[0.65rem] font-body text-paper focus:outline-2 focus:outline-accent focus:outline-offset-1"
-          />
-
-          <label
-            htmlFor="message"
-            className="mt-3 text-[0.85rem] font-semibold text-paper"
-          >
+          <label className="artist-message">
             Message
+            <textarea name="message" rows={4} required />
           </label>
-          <textarea
-            id="message"
-            name="message"
-            rows={5}
-            required
-            className="rounded-lg border border-border bg-forest px-[0.8rem] py-[0.65rem] font-body text-paper focus:outline-2 focus:outline-accent focus:outline-offset-1"
-          />
-
           <button
-            className="btn-primary mt-5 self-start"
+            className="btn-primary"
             type="submit"
             disabled={!configured || status === "sending"}
           >
@@ -114,7 +67,7 @@ function Contact() {
           </button>
 
           {status === "error" && (
-            <p className="text-[0.9rem] text-accent-soft">
+            <p role="alert">
               Something went wrong sending that — please try again, or reach out
               on Instagram instead.
             </p>

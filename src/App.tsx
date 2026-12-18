@@ -1,26 +1,29 @@
+import FieldNotes from './components/FieldNotes'
+import Animarium from './components/Animarium'
 import Header from './components/Header.tsx'
 import Hero from './components/Hero.tsx'
 import Blurb from './components/Blurb.tsx'
 import Portfolio from './components/Portfolio.tsx'
 import Shop from './components/Shop.tsx'
-import Connect from './components/Connect.tsx'
-import Contact from './components/Contact.tsx'
 import Footer from './components/Footer.tsx'
 
 function App() {
+  const journal = location.pathname.startsWith('/field-notes')
   return (
-    <>
+    <div id="top">
       <Header />
       <main>
+        {journal ? <FieldNotes full /> : <>
         <Hero />
-        <Blurb />
-        <Portfolio />
+        <Animarium />
         <Shop />
-        <Connect />
-        <Contact />
+        <FieldNotes />
+        <Portfolio />
+        <Blurb />
+        </>}
       </main>
       <Footer />
-    </>
+    </div>
   )
 }
 

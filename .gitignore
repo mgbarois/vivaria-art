@@ -6,3 +6,9 @@ dist-ssr
 *.local
 *.tsbuildinfo
 .DS_Store
+
+# Local camera originals
+/storefront/photography/
+/storefront/portfolio/
+/storefront/field-notes/
+/storefront/luna.png

@@ -1,33 +1,24 @@
 # Vivaria Art & Designs
 
-Landing page for Vivaria Art & Designs by Madeleine Barois, built with React + TypeScript + Vite, ready to deploy on Vercel.
+React, TypeScript and Vite storefront for Madeleine Barois. Use `npm run dev` locally and `npm run build` to generate the deployable `dist` folder.
 
-## Structure
+## Updating the shop
 
-- `src/components/` — one component per section (Header, Hero, Blurb, Portfolio, Shop, Connect, Contact, Footer)
-- `src/data/links.ts` — every external link in one place. `shopEntries` drives the Shop cards (Etsy, Redbubble); set `ready: false` on an entry to render it as a "coming soon" card instead of a live link. `artistWebsite` and `socialLinks` drive the Connect section.
-- `public/` — logo, moth artwork, portfolio pieces, and shop preview images, sourced from the repo's `assets/` folder.
+- Edit the ordered products in `src/data/links.ts`. The first three entries form the featured row. Filters come from the category names.
+- Leave out `url` for unlisted products. Adding a direct Etsy listing URL replaces the coming-soon badge with a link. Use `otherListings` for grouped designs.
+- Assign each subject separately, e.g. `themes: ["Animal", "Aquatic"]`. Only predefined themes used by a product appear in the menu. Add new theme icons in `src/components/FilterMenu.tsx`.
+- Put web-sized photos in `storefront`. Each product’s `images` list contains one or more entries like `{ src: "/tote-front.jpg", alt: "Front of the tote" }`. Photos fill a square frame with a centred crop. Add `cutout: true` only for isolated artwork or white-background mockups that need padding and background blending. The first image is the cover. Additional images enable swiping, arrows and a photo counter. The initial names, categories and shop destinations are placeholders. Check each against the actual listing before launch.
+- Add `sold: true` to each photo of a sold item, including close-ups. Omit it for available items. This badge only affects that photo and leaves the product link active.
+- Product photos in `storefront` are public. Deploy only the production `dist` directory. The old `public` directory is retained for source material and excluded from the build. Keep private masters outside any public repository.
+- Update the studio feature and selected works in `src/components/Portfolio.tsx`.
+- Set VITE_FORMSPREE_ID in the deployment environment to enable the form. Otherwise visitors can reach Madeleine on Instagram.
 
-## Local development
+## Protected images
 
-```bash
-npm install
-npm run dev
-```
+Use Node 22.18+ and run `npm run protect` after adding photos. This also runs before dev and build. Keep the dev server local. Deploy only `dist`. Commit the generated `storefront/protected` web copies so builds without private originals can reuse them.
 
-Then open the printed local URL in your browser.
+For Field Notes, put the original, e.g. `leaf.jpg`, in `storefront/photography/`. Add an observation in `src/data/fieldNotes.ts` with `src: "/protected/field-notes/leaf.webp"`, a unique number, thumbnail dimensions, title, alt text and themes. Optional fields include location, year, note and featured. Choose three featured entries. Older local 1600px copies in `storefront/field-notes/` are fallback inputs only.
 
-## Notes
+For artwork, put local source files in `storefront/portfolio/` and list the filename in `src/components/Portfolio.tsx`. Source directories and the unmarked luna image are excluded from production. The script generates 720px thumbnails and up to 1200px lightbox and artwork files with the Vivaria wordmark and copyright metadata. The watermark discourages reuse but cannot prevent screenshots. Product photos do not go through this process.
 
-- Styled with [Tailwind CSS v4](https://tailwindcss.com) via the `@tailwindcss/vite` plugin — no separate config file. Theme colors/fonts are defined in `src/index.css` under `@theme`, and a few repeated patterns (`.section`, `.btn-primary`, `.card`, etc.) are defined there with `@utility` so components stay readable.
-- The color palette (deep forest greens, cream text, terracotta accent) is pulled from the [Printify shop](https://vivaria-designs.printify.me/), so the landing page and shop feel like one brand.
-- Fonts: [Megrim](https://fonts.google.com/specimen/Megrim) for the `h1`, [Georama](https://fonts.google.com/specimen/Georama) for everything else — matching madeleinebarois.com.
-- The Blurb section currently has placeholder copy — swap it for a real artist statement in `src/components/Blurb.tsx` whenever ready.
-- The Etsy shop card links to `https://www.etsy.com/de-en/shop/VivariaByMadeleine`.
-- The Contact form uses [Formspree](https://formspree.io) (free tier: 50 submissions/month), same as madeleinebarois.com. Copy `.env.example` to `.env` and set `VITE_FORMSPREE_ID` to your form ID (restart `npm run dev` after adding it). Until it's set up, the section still renders with a note instead of submitting. When deploying, add the same env var in your host's project settings.
-
-## Deploying to Vercel
-
-1. Push this folder to a GitHub repo (or use the existing one already connected to this folder).
-2. In Vercel, "Add New Project" → import the repo. Vercel auto-detects Vite; no config needed.
-3. Deploy, then attach your `vivaria-art.com` domain under Project → Settings → Domains.
+After publishing, check /robots.txt and purge any previously cached originals from your host if necessary.
