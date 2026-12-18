@@ -9,13 +9,16 @@ export default function Animarium() {
         />
         <div>
           <div className="deck-brand">
-            <img src="/animarium/animarium-logo.svg" alt="" width="50" height="50" />
+            <img
+              src="/animarium/animarium-logo.svg"
+              alt=""
+              width="50"
+              height="50"
+            />
             Animarium
             <span>Coming soon</span>
           </div>
-          <h2 id="animarium-title">
-            Explore the <em>wilderness within</em>
-          </h2>
+          <h2 id="animarium-title">Explore the wilderness within</h2>
           <p>
             Meet Animarium, an illustrated card deck for self-reflection,
             inspired by the animal kingdom and the curious creatures that live
