@@ -34,7 +34,39 @@
 .journal-entry img { display: block; width: 100%; border-radius: 16px; background: #dce4d9; }
 .journal-masonry img { height: auto; }
 .journal-preview img { height: auto; aspect-ratio: 1.15; object-fit: cover; }
-.journal-entry:hover i { text-decoration: underline; text-underline-offset: 4px; }
+.journal-entry { position: relative; }
+.journal-photo { display: block; width: 100%; cursor: zoom-in; }
+.journal-photo::after { content: ""; position: absolute; inset: 0; }
+.journal-entry .observation { position: relative; pointer-events: none; }
+.species-name {
+  position: relative;
+  pointer-events: auto;
+  font: inherit;
+  color: inherit;
+  cursor: help;
+  text-decoration: underline dotted 1px;
+  text-underline-offset: 4px;
+  max-width: 100%;
+  overflow-wrap: anywhere;
+}
+.species-tip {
+  position: absolute;
+  bottom: calc(100% + 6px);
+  left: 0;
+  width: fit-content;
+  max-width: 100%;
+  overflow-wrap: anywhere;
+  padding: 6px 10px;
+  color: var(--cream);
+  background: var(--green);
+  border: 1px solid #eab88699;
+  border-radius: 6px;
+  font: italic 14px/1.35 var(--font-body);
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity .15s;
+}
+.species-tip[data-open="true"] { opacity: 1; visibility: visible; }
 .observation { display: flex; flex-wrap: wrap; gap: 4px 12px; align-items: baseline; margin-top: 14px; }
 .observation > span { font-size: 11px; font-weight: 500; letter-spacing: .14em; text-transform: uppercase; }
 .observation i { font: italic 22px var(--font-heading); }
@@ -46,6 +78,7 @@
   font-size: 13px;
   line-height: 1.4;
 }
+.observation .scientific-name { font-style: italic; line-height: 1.2; margin-top: -2px; }
 .observation-place svg { display: inline-block; vertical-align: -0.17em; margin-right: 4px; color: #92502d; }
 .observation-place + time { white-space: nowrap; }
 .observation-place + time::before { content: '·'; margin: 0 6px; }
@@ -72,8 +105,8 @@ body:has(.journal dialog[open]) { overflow: hidden; }
 }
 @media (max-width: 600px) {
   .journal-preview { grid-template-columns: repeat(2,minmax(0,1fr)); }
-  .journal-preview button:first-child { grid-column: 1/-1; }
-  .journal-preview button:first-child img { aspect-ratio: 1.8; }
+  .journal-preview > .journal-entry:first-child { grid-column: 1/-1; }
+  .journal-preview > .journal-entry:first-child img { aspect-ratio: 1.8; }
   .journal-entry { margin-bottom: 18px; }
   .journal-entry img { border-radius: 10px; }
   .observation { margin-top: 9px; }

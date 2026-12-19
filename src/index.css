@@ -461,10 +461,11 @@ h3{font-size:21px}
 
 .journal .photo-rights, .story .art-rights p {
   margin: 18px 0 24px;
-  max-width: 70ch;
   font: italic 17px/1.6 var(--font-heading);
 }
 .art-rights { grid-column: 1 / -1; }
+.story .art-rights p { max-width: 70ch; }
+.photo-rights a { white-space: nowrap; }
 .photo-rights a, .art-rights p a { text-decoration: underline; text-underline-offset: 3px; }
 @media print {
   .journal img, .plate img, .studies img, .prints img:first-child,
@@ -529,6 +530,19 @@ h3{font-size:21px}
   font-size: 12px;
   font-variant-numeric: tabular-nums;
   pointer-events: none;
+}
+
+@media (max-width: 700px) {
+  /* Keep the full 40px tap area around the smaller chevrons. */
+  .photo-arrow::before { inset: 10px; background: #fffaf080; }
+  .photo-arrow svg { width: 13px; height: 13px; }
+  .photo-position {
+    bottom: 5px;
+    padding: 1px 6px;
+    font-size: 11px;
+    line-height: 1.35;
+    background: #fcf8efad;
+  }
 }
 
 .coming-soon {

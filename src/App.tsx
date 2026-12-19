@@ -1,3 +1,4 @@
+import { useLayoutEffect } from 'react'
 import FieldNotes from './components/FieldNotes'
 import Animarium from './components/Animarium'
 import Header from './components/Header.tsx'
@@ -9,6 +10,12 @@ import Footer from './components/Footer.tsx'
 
 function App() {
   const journal = location.pathname.startsWith('/field-notes')
+  // Cross-page fragments can resolve before React mounts the target section.
+  useLayoutEffect(() => {
+    const id = location.hash.slice(1)
+    if (id) document.getElementById(id)?.scrollIntoView({ behavior: 'instant' })
+  }, [])
+
   return (
     <div id="top">
       <Header />
