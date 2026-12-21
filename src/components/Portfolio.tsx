@@ -1,3 +1,4 @@
+import LoadingImage from "./LoadingImage";
 import { useRef } from "react";
 import { ChevronIcon } from "./icons";
 import { cara, etsy } from "../data/links";
@@ -40,7 +41,7 @@ export default function Portfolio() {
             alt="Three painted butterfly and moth studies"
           />
           <img
-            src="/products/sticker-3.jpg"
+            src="/optimized/products/sticker-3.jpg.960.webp"
             loading="lazy"
             alt="The three studies as individual stickers"
           />
@@ -53,14 +54,14 @@ export default function Portfolio() {
             to shop
           </h2>
           <p>
-            Most of my designs begin on paper, in watercolour, pen or pencil. I
+            Most of my designs start on paper, in watercolour, pen or pencil. I
             scan the originals, then play with the colours, crop a detail or
             mirror a shape to make a repeating pattern.
           </p>
           <p>
             At home I print on card stock, art paper, sticker sheets, and
-            garment transfers. By hand, I apply the designs to fabric, cut out
-            stickers, trim, frame, and add final touches.
+            garment transfers. By hand, I cut out, trim, frame, apply to fabric,
+            and add final touches to my designs.
           </p>
           <p>
             For a few pieces, I work with a print-on-demand partner who prints
@@ -80,7 +81,7 @@ export default function Portfolio() {
           >
             {works.map(([src, title, alt], index) => (
               <figure key={src}>
-                <img
+                <LoadingImage
                   loading="lazy"
                   draggable={false}
                   src={"/protected/portfolio/" + src + ".webp"}

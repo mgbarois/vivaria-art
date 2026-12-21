@@ -8,8 +8,9 @@
     "build": "tsc -b && vite build",
     "preview": "vite preview",
     "protect": "node --experimental-strip-types scripts/protect-images.mjs",
-    "prebuild": "npm run protect",
-    "predev": "npm run protect"
+    "images": "npm run protect && node --experimental-strip-types scripts/optimize-images.mjs",
+    "prebuild": "npm run images",
+    "predev": "npm run images"
   },
   "dependencies": {
     "react": "^18.3.1",

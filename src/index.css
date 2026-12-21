@@ -557,3 +557,21 @@ h3{font-size:21px}
   line-height: 1.35;
   text-align: center;
 }
+
+/* Reserve the existing image frames while photos decode. */
+img[data-loading] { transition: opacity .22s ease-out; }
+img[data-loading="true"] { opacity: 0; }
+.photo-track > :has(img[data-loading="true"]),
+.journal-photo:has(img[data-loading="true"]) {
+  background: linear-gradient(110deg, #8476520a 30%, #fff9e885 50%, #8476520a 70%);
+  background-size: 240% 100%;
+}
+.journal-photo:has(img[data-loading="true"]) { border-radius: 16px; background-color: #dce4d9; }
+@media (prefers-reduced-motion: no-preference) {
+  .photo-track > :has(img[data-loading="true"]),
+  .journal-photo:has(img[data-loading="true"]) {
+    animation: photo-loading 1.8s ease-in-out infinite;
+  }
+}
+@keyframes photo-loading { from { background-position: 100% 0; } to { background-position: 0 0; } }
+@media (prefers-reduced-motion: reduce) { img[data-loading] { transition: none; } }

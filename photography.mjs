@@ -1,7 +1,7 @@
 import { constants, cpSync } from 'node:fs'
 import { relative } from 'node:path'
 
-const privatePaths = new Set(['photography', 'portfolio', 'field-notes', 'luna.png'])
+const privatePaths = new Set(['products', 'photography', 'portfolio', 'field-notes', 'luna.png'])
 
 /** @type {import('vite').Plugin} */
 export const copyStorefront = {

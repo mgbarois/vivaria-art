@@ -7,6 +7,9 @@ dist-ssr
 *.tsbuildinfo
 .DS_Store
 
+# Generated responsive images
+/storefront/optimized/
+
 # Local camera originals
 /storefront/photography/
 /storefront/portfolio/

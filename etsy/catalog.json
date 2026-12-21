@@ -1,0 +1,663 @@
+[
+  {
+    "id": "all-purpose-tins",
+    "title": "All-purpose tins",
+    "description": "Rectangular hinged steel tins for storing essentials or other small items",
+    "category": "Bags & Containers",
+    "themes": [
+      "Abstract",
+      "Microbial",
+      "Geological"
+    ],
+    "shipping_hint": "germany",
+    "photos": [
+      {
+        "file": "storefront/products/tins.jpg",
+        "alt": "All-purpose tins"
+      },
+      {
+        "file": "storefront/products/tins-front.jpg",
+        "alt": "Tin front view"
+      },
+      {
+        "file": "storefront/products/tins-side.jpg",
+        "alt": "Tin side"
+      },
+      {
+        "file": "storefront/products/tins-inside.jpg",
+        "alt": "Tin inside view"
+      },
+      {
+        "file": "storefront/products/tins-back.jpg",
+        "alt": "Tin back view"
+      },
+      {
+        "file": "storefront/products/tin-1.jpg",
+        "alt": "Tin design"
+      },
+      {
+        "file": "storefront/products/tin-2.jpg",
+        "alt": "Tin design"
+      },
+      {
+        "file": "storefront/products/tin-3.jpg",
+        "alt": "Tin design"
+      },
+      {
+        "file": "storefront/products/tin-4.jpg",
+        "alt": "Tin design"
+      },
+      {
+        "file": "storefront/products/tin-5.jpg",
+        "alt": "Tin design"
+      },
+      {
+        "file": "storefront/products/tin-6.jpg",
+        "alt": "Tin design"
+      },
+      {
+        "file": "storefront/products/tin-7.jpg",
+        "alt": "Tin design"
+      }
+    ]
+  },
+  {
+    "id": "round-cosmetic-tins",
+    "title": "Round cosmetic tins",
+    "description": "Small circular steel tins for cosmetic essentials",
+    "category": "Bags & Containers",
+    "themes": [
+      "Abstract",
+      "Microbial",
+      "Geological"
+    ],
+    "shipping_hint": "germany",
+    "photos": [
+      {
+        "file": "storefront/products/tins-round.jpg",
+        "alt": "Round cosmetic tins"
+      },
+      {
+        "file": "storefront/products/tins-round-side.jpg",
+        "alt": "Side view of round cosmetic tins"
+      },
+      {
+        "file": "storefront/products/tins-round-inside.jpg",
+        "alt": "Inside view of round cosmetic tins"
+      },
+      {
+        "file": "storefront/products/tins-round-back.jpg",
+        "alt": "Back view of round cosmetic tins"
+      }
+    ]
+  },
+  {
+    "id": "travel-kits",
+    "title": "Travel kits",
+    "description": "Set of compact travel essentials (pouch, all-purpose tin, and round cosmetic tin)",
+    "category": "Bags & Containers",
+    "themes": [
+      "Abstract",
+      "Microbial",
+      "Geological"
+    ],
+    "shipping_hint": "germany",
+    "photos": [
+      {
+        "file": "storefront/products/travel-kit-1.jpg",
+        "alt": "Travel kit"
+      },
+      {
+        "file": "storefront/products/travel-kit-5.jpg",
+        "alt": "Travel kit"
+      },
+      {
+        "file": "storefront/products/travel-kit-6.jpg",
+        "alt": "Travel kit"
+      },
+      {
+        "file": "storefront/products/travel-kit-mixed.jpg",
+        "alt": "Travel kit"
+      },
+      {
+        "file": "storefront/products/travel-kit-2.jpg",
+        "alt": "Travel kit"
+      },
+      {
+        "file": "storefront/products/travel-kit-3.jpg",
+        "alt": "Travel kit"
+      }
+    ]
+  },
+  {
+    "id": "matted-prints",
+    "title": "Matted prints",
+    "description": "Square (15x15cm) and rectangular (15x20cm) prints with black matting",
+    "category": "Prints & Paper goods",
+    "themes": [
+      "Abstract",
+      "Microbial",
+      "Geological"
+    ],
+    "shipping_hint": "germany",
+    "photos": [
+      {
+        "file": "storefront/products/matted-prints-1.jpg",
+        "alt": "Front view of matted prints"
+      },
+      {
+        "file": "storefront/products/matted-prints-2.jpg",
+        "alt": "Side view of matted prints"
+      },
+      {
+        "file": "storefront/products/matted-prints-3.jpg",
+        "alt": "Closeup view of matted prints"
+      },
+      {
+        "file": "storefront/products/matted-prints-back.jpeg",
+        "alt": "Back view of matted prints"
+      },
+      {
+        "file": "storefront/products/matted-print-5.jpg",
+        "alt": "Matted print"
+      },
+      {
+        "file": "storefront/products/matted-print-1.jpg",
+        "alt": "Back view of matted prints"
+      },
+      {
+        "file": "storefront/products/matted-print-2.jpg",
+        "alt": "Back view of matted prints"
+      },
+      {
+        "file": "storefront/products/matted-print-3.jpg",
+        "alt": "Back view of matted prints"
+      },
+      {
+        "file": "storefront/products/matted-print-4.jpg",
+        "alt": "Back view of matted prints"
+      },
+      {
+        "file": "storefront/products/matted-print-5.jpg",
+        "alt": "Back view of matted prints"
+      },
+      {
+        "file": "storefront/products/matted-print-6.jpg",
+        "alt": "Back view of matted prints"
+      },
+      {
+        "file": "storefront/products/matted-print-7.jpg",
+        "alt": "Back view of matted prints"
+      },
+      {
+        "file": "storefront/products/matted-print-8.jpg",
+        "alt": "Back view of matted prints"
+      }
+    ]
+  },
+  {
+    "id": "greeting-cards-abstract",
+    "title": "Greeting cards - Abstract",
+    "description": "Pack of illustrated greeting cards (6 or 12) with envelopes",
+    "category": "Prints & Paper goods",
+    "themes": [
+      "Abstract",
+      "Microbial",
+      "Geological"
+    ],
+    "shipping_hint": "germany",
+    "photos": [
+      {
+        "file": "storefront/products/cards-3.jpg",
+        "alt": "Greeting cards"
+      },
+      {
+        "file": "storefront/products/cards-1.jpg",
+        "alt": "Greeting cards"
+      },
+      {
+        "file": "storefront/products/card-1.jpg",
+        "alt": "Greeting card front"
+      },
+      {
+        "file": "storefront/products/card-2.jpg",
+        "alt": "Greeting card back"
+      },
+      {
+        "file": "storefront/products/card-3.jpg",
+        "alt": "Greeting card inside"
+      }
+    ]
+  },
+  {
+    "id": "greeting-cards-flora-fauna",
+    "title": "Greeting cards - Flora & Fauna",
+    "description": "Pack of illustrated greeting cards (6 or 12) with envelopes",
+    "category": "Prints & Paper goods",
+    "themes": [
+      "Animal",
+      "Botanical",
+      "Entomological",
+      "Aquatic",
+      "Fungal"
+    ],
+    "shipping_hint": "germany",
+    "photos": [
+      {
+        "file": "storefront/products/creature-card.jpg",
+        "alt": "Creature cards"
+      },
+      {
+        "file": "storefront/products/creature-cards.jpg",
+        "alt": "Creature cards"
+      },
+      {
+        "file": "storefront/products/creature-card-1.jpg",
+        "alt": "Creature card closeup"
+      },
+      {
+        "file": "storefront/products/creature-card-2.jpg",
+        "alt": "Creature card  front"
+      },
+      {
+        "file": "storefront/products/creature-card-3.jpg",
+        "alt": "Creature card back"
+      },
+      {
+        "file": "storefront/products/creature-card-4.jpg",
+        "alt": "Creature card inside"
+      }
+    ]
+  },
+  {
+    "id": "tote-bags",
+    "title": "Tote bags",
+    "description": "Hand-printed (Direct-To-Film) cotton tote bags",
+    "category": "Bags & Containers",
+    "themes": [
+      "Aquatic"
+    ],
+    "shipping_hint": "germany",
+    "photos": [
+      {
+        "file": "storefront/products/tote-1.jpg",
+        "alt": "Tote bags"
+      },
+      {
+        "file": "storefront/products/tote-3.jpg",
+        "alt": "Tote bag"
+      },
+      {
+        "file": "storefront/products/tote-4.jpg",
+        "alt": "Tote bag"
+      },
+      {
+        "file": "storefront/products/tote-5.jpg",
+        "alt": "Tote bag"
+      },
+      {
+        "file": "storefront/products/tote-6.jpg",
+        "alt": "Tote bag"
+      },
+      {
+        "file": "storefront/products/tote-7.jpg",
+        "alt": "Tote bag"
+      }
+    ]
+  },
+  {
+    "id": "bookmarks",
+    "title": "Bookmarks",
+    "description": "Bookmarks with abstract illustrations",
+    "category": "Prints & Paper goods",
+    "themes": [
+      "Abstract",
+      "Microbial",
+      "Geological"
+    ],
+    "shipping_hint": "germany",
+    "photos": [
+      {
+        "file": "storefront/products/bookmarks.jpg",
+        "alt": "Bookmarks"
+      },
+      {
+        "file": "storefront/products/bookmark.jpg",
+        "alt": "Bookmark"
+      }
+    ]
+  },
+  {
+    "id": "aquatic-life-stickers",
+    "title": "Aquatic life stickers",
+    "description": "Pack of 6 aquatic life stickers",
+    "category": "Stickers & Magnets",
+    "themes": [
+      "Animal",
+      "Aquatic"
+    ],
+    "shipping_hint": "germany",
+    "photos": [
+      {
+        "file": "storefront/products/stickers-aquatic-life.jpg",
+        "alt": "Aquatic life stickers"
+      },
+      {
+        "file": "storefront/products/stickers-fish.jpg",
+        "alt": "Aquatic life stickers"
+      },
+      {
+        "file": "storefront/products/stickers-jelly.jpg",
+        "alt": "Aquatic life stickers"
+      },
+      {
+        "file": "storefront/products/stickers-algae-1.jpg",
+        "alt": "Aquatic life stickers"
+      },
+      {
+        "file": "storefront/products/stickers-algae-2.jpg",
+        "alt": "Aquatic life stickers"
+      },
+      {
+        "file": "storefront/products/stickers-bull-kelp-2.jpg",
+        "alt": "Aquatic life stickers"
+      },
+      {
+        "file": "storefront/products/stickers-bull-kelp-1.jpg",
+        "alt": "Aquatic life stickers"
+      }
+    ]
+  },
+  {
+    "id": "framed-prints-10x15",
+    "title": "Framed prints (10x15)",
+    "description": "Art print with black wood frame and plexiglass (10x15cm)",
+    "category": "Prints & Paper goods",
+    "themes": [
+      "Aquatic"
+    ],
+    "shipping_hint": "germany",
+    "photos": [
+      {
+        "file": "storefront/products/framed-print-black-10x15.jpeg",
+        "alt": "Framed prints (black 10x15cm)"
+      },
+      {
+        "file": "storefront/products/framed-print-black-10x15-front.jpg",
+        "alt": "Framed prints (black 10x15cm)"
+      },
+      {
+        "file": "storefront/products/framed-print-black-10x15-side.jpg",
+        "alt": "Framed prints (black 10x15cm)"
+      },
+      {
+        "file": "storefront/products/framed-print-black-10x15-back.jpg",
+        "alt": "Framed prints (black 10x15cm)"
+      }
+    ]
+  },
+  {
+    "id": "square-framed-prints-10x10",
+    "title": "Square framed prints (10x10)",
+    "description": "Art print with dark wood frame and glass (10x10cm)",
+    "category": "Prints & Paper goods",
+    "themes": [
+      "Aquatic"
+    ],
+    "shipping_hint": "germany",
+    "photos": [
+      {
+        "file": "storefront/products/dark-wood-frame-frog-perspective.jpg",
+        "alt": "Framed print perspective view"
+      },
+      {
+        "file": "storefront/products/dark-wood-frame-side.jpg",
+        "alt": "Framed print side view"
+      },
+      {
+        "file": "storefront/products/dark-wood-frame-back.jpg",
+        "alt": "Framed print back view"
+      },
+      {
+        "file": "storefront/products/dark-wood-frame-chantrelle.jpg",
+        "alt": "Framed print with chantrelle mushroom"
+      },
+      {
+        "file": "storefront/products/dark-wood-frame-fish.jpg",
+        "alt": "Framed print with chantrelle mushroom"
+      },
+      {
+        "file": "storefront/products/dark-wood-frame-treasure-planet-1.jpg",
+        "alt": "Framed print with treasure planet"
+      },
+      {
+        "file": "storefront/products/dark-wood-frame-treasure-planet-2.jpg",
+        "alt": "Framed print with treasure planet"
+      }
+    ]
+  },
+  {
+    "id": "square-inset-frame-prints-12x12",
+    "title": "Square inset frame prints (12x12)",
+    "description": "Art print with stained pinewood inset frame and no glass (12x12cm)",
+    "category": "Prints & Paper goods",
+    "themes": [
+      "Aquatic"
+    ],
+    "shipping_hint": "germany",
+    "photos": [
+      {
+        "file": "storefront/products/frame-pine.jpeg",
+        "alt": "Framed print front view"
+      },
+      {
+        "file": "storefront/products/frame-pine-side.jpg",
+        "alt": "Framed print side view"
+      },
+      {
+        "file": "storefront/products/frame-pine-back.jpg",
+        "alt": "Framed print back view"
+      }
+    ]
+  },
+  {
+    "id": "wooden-magnets",
+    "title": "Wooden magnets",
+    "description": "Set 6 small round wooden fridge magnets",
+    "category": "Stickers & Magnets",
+    "themes": [
+      "Aquatic"
+    ],
+    "shipping_hint": "germany",
+    "photos": [
+      {
+        "file": "storefront/products/magnets-wood.jpg",
+        "alt": "Wood magnets"
+      },
+      {
+        "file": "storefront/products/magnet-wood-1.jpg",
+        "alt": "Wood magnets"
+      },
+      {
+        "file": "storefront/products/magnets-wood-side.jpg",
+        "alt": "Wood magnets"
+      },
+      {
+        "file": "storefront/products/magnets-wood-back.jpg",
+        "alt": "Wood magnets"
+      }
+    ]
+  },
+  {
+    "id": "plastic-magnets",
+    "title": "Plastic magnets",
+    "description": "Small round black plastic fridge magnets",
+    "category": "Stickers & Magnets",
+    "themes": [
+      "Aquatic"
+    ],
+    "shipping_hint": "germany",
+    "photos": [
+      {
+        "file": "storefront/products/magnets-plastic-1.jpg",
+        "alt": "Plastic magnets"
+      },
+      {
+        "file": "storefront/products/magnets-plastic-2.jpg",
+        "alt": "Plastic magnets"
+      },
+      {
+        "file": "storefront/products/magnets-plastic-3.jpg",
+        "alt": "Plastic magnets"
+      }
+    ]
+  },
+  {
+    "id": "kiss-cut-magnets",
+    "title": "Kiss-cut magnets",
+    "description": "Fine kiss-cut magnetic vinyl fridge decor",
+    "category": "Stickers & Magnets",
+    "themes": [
+      "Aquatic",
+      "Entomological",
+      "Botanical",
+      "Animal"
+    ],
+    "shipping_hint": "germany",
+    "photos": [
+      {
+        "file": "storefront/products/magnets-kisscut.jpg",
+        "alt": "Kiss-cut magnets"
+      },
+      {
+        "file": "storefront/products/magnets-kisscut-front.jpg",
+        "alt": "Kiss-cut magnets"
+      },
+      {
+        "file": "storefront/products/magnets-kisscut-back.jpg",
+        "alt": "Kiss-cut magnets"
+      }
+    ]
+  },
+  {
+    "id": "round-stickers",
+    "title": "Round stickers",
+    "description": "Set of 9 round vinyl stickers",
+    "category": "Stickers & Magnets",
+    "themes": [
+      "Celestial",
+      "Microbial",
+      "Abstract"
+    ],
+    "shipping_hint": "germany",
+    "photos": [
+      {
+        "file": "storefront/products/stickers-celestial.jpg",
+        "alt": "Round stickers"
+      },
+      {
+        "file": "storefront/products/stickers-celestial-front.jpg",
+        "alt": "Round stickers"
+      },
+      {
+        "file": "storefront/products/stickers-celestial-back.jpg",
+        "alt": "Round stickers"
+      }
+    ]
+  },
+  {
+    "id": "fantasy-stickers",
+    "title": "Fantasy stickers",
+    "description": "Set of 4 sturdy fantastical vinyl stickers",
+    "category": "Stickers & Magnets",
+    "themes": [
+      "Fungal",
+      "Abstract",
+      "Animal",
+      "Aquatic"
+    ],
+    "shipping_hint": "germany",
+    "photos": [
+      {
+        "file": "storefront/products/stickers-creature.jpg",
+        "alt": "Fantasy stickers"
+      },
+      {
+        "file": "storefront/products/stickers-creature-fish.jpg",
+        "alt": "Fantasy stickers"
+      },
+      {
+        "file": "storefront/products/stickers-creature-fungus.jpg",
+        "alt": "Fantasy stickers"
+      },
+      {
+        "file": "storefront/products/stickers-creature-dragon.jpg",
+        "alt": "Fantasy stickers"
+      },
+      {
+        "file": "storefront/products/stickers-creature-chantrelle.jpg",
+        "alt": "Fantasy stickers"
+      }
+    ]
+  },
+  {
+    "id": "upcycled-sweaters",
+    "title": "Upcycled sweaters",
+    "description": "Second-hand sweaters enhanced with creature designs",
+    "category": "Clothing",
+    "themes": [
+      "Aquatic"
+    ],
+    "shipping_hint": "germany",
+    "photos": [
+      {
+        "file": "storefront/products/sweaters.jpg",
+        "alt": "Upcycled sweaters"
+      },
+      {
+        "file": "storefront/products/sweater-fish-black-hoodie-m.jpg",
+        "alt": "Upcycled sweaters"
+      },
+      {
+        "file": "storefront/products/sweater-fish-black-hoodie-m-closeup.jpg",
+        "alt": "Upcycled sweaters"
+      },
+      {
+        "file": "storefront/products/sweater-frog-black-m.jpg",
+        "alt": "Upcycled sweaters"
+      },
+      {
+        "file": "storefront/products/sweater-frog-black-m-closeup.jpg",
+        "alt": "Upcycled sweaters"
+      },
+      {
+        "file": "storefront/products/sweater-jelly-green-m.jpg",
+        "alt": "Upcycled sweaters"
+      },
+      {
+        "file": "storefront/products/sweater-jelly-green-m-closeup.jpg",
+        "alt": "Upcycled sweaters"
+      },
+      {
+        "file": "storefront/products/sweater-monarch-green-l.jpg",
+        "alt": "Upcycled sweaters"
+      },
+      {
+        "file": "storefront/products/sweater-monarch-navy-s.jpg",
+        "alt": "Upcycled sweaters"
+      },
+      {
+        "file": "storefront/products/sweater-monarch-navy-s-closeup.jpg",
+        "alt": "Upcycled sweaters"
+      },
+      {
+        "file": "storefront/products/sweater-salamander-green-l.jpg",
+        "alt": "Upcycled sweaters"
+      },
+      {
+        "file": "storefront/products/sweater-salamander-green-l-closeup.jpg",
+        "alt": "Upcycled sweaters"
+      }
+    ]
+  }
+]

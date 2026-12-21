@@ -1,0 +1,40 @@
+# Enter prices in shop currency, e.g. 24.90. Blank prices skip the product.
+all-purpose-tins:
+  price:
+round-cosmetic-tins:
+  price:
+travel-kits:
+  price:
+matted-prints:
+  15x15 cm:
+  15x20 cm:
+greeting-cards-abstract:
+  6 cards:
+  12 cards:
+greeting-cards-flora-fauna:
+  6 cards:
+  12 cards:
+tote-bags:
+  price:
+bookmarks:
+  price:
+aquatic-life-stickers:
+  price:
+framed-prints-10x15:
+  price:
+square-framed-prints-10x10:
+  price:
+square-inset-frame-prints-12x12:
+  price:
+wooden-magnets:
+  price:
+plastic-magnets:
+  price:
+kiss-cut-magnets:
+  price:
+round-stickers:
+  price:
+fantasy-stickers:
+  price:
+upcycled-sweaters:
+  price:

@@ -1,3 +1,4 @@
+import LoadingImage from "./LoadingImage";
 import { Fragment, useEffect, useId, useRef, useState } from "react";
 import { observations, type Observation } from "../data/fieldNotes";
 import { themes } from "../data/links";
@@ -228,18 +229,11 @@ export default function FieldNotes({ full = false }: { full?: boolean }) {
                   <dfn>Vivaria</dfn> <span>noun, plural</span>
                 </dt>
                 <dd>
-                  Plural of <strong>vivarium</strong> (
-                  <a
-                    href="https://en.wikipedia.org/wiki/Latin_language"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                  >
-                    Latin
-                  </a>{" "}
-                  for “place of life”).
+                  Plural of <strong>vivarium</strong> ( Latin for “place of
+                  life”).
                 </dd>
                 <dd>
-                  An area for keeping and raising animals or plants for
+                  Areas for keeping and raising animals or plants for
                   observation or research.
                 </dd>
               </dl>
@@ -275,9 +269,19 @@ export default function FieldNotes({ full = false }: { full?: boolean }) {
                   dialog.current?.showModal();
                 }}
               >
-                <img
+                <LoadingImage
                   draggable={false}
                   src={entry.src}
+                  srcSet={
+                    entry.width > 420
+                      ? `/optimized${entry.src}.420.webp 420w, ${entry.src} ${entry.width}w`
+                      : undefined
+                  }
+                  sizes={
+                    !full && i === 0
+                      ? "(max-width: 600px) 88vw, 30vw"
+                      : "(max-width: 850px) 44vw, (max-width: 1320px) 29vw, 372px"
+                  }
                   width={entry.width}
                   height={entry.height}
                   alt={entry.alt}
@@ -319,7 +323,7 @@ export default function FieldNotes({ full = false }: { full?: boolean }) {
             >
               <CloseIcon className="size-5" />
             </button>
-            <img
+            <LoadingImage
               draggable={false}
               src={current.src.replace(".webp", "-large.webp")}
               loading="lazy"
