@@ -1,3 +1,4 @@
+import InstagramLink from './InstagramLink'
 import {useState} from 'react'
 import {MenuIcon, CloseIcon} from './icons'
 import {etsy} from '../data/links'
@@ -15,7 +16,10 @@ export default function Header(){
         <a href="/#blurb">About me</a>
         <a href="/#contact">Contact</a>
       </nav>
-      <a className="store" href={etsy} target="_blank" rel="noopener noreferrer">Etsy shop ↗</a>
+      <div className="header-links">
+        <InstagramLink iconOnly />
+        <a className="store" href={etsy} target="_blank" rel="noopener noreferrer">Etsy shop ↗</a>
+      </div>
       <button aria-expanded={open} aria-label="Toggle navigation" onClick={()=>setOpen(!open)}><Icon className="size-6"/></button>
     </div>
   </header>

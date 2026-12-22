@@ -221,9 +221,7 @@ export default function FieldNotes({ full = false }: { full?: boolean }) {
           <div className="inspiration-intro">
             <div>
               <div className="tag">The world of Vivaria</div>
-              <h2>
-                A place of <em>life</em>
-              </h2>
+              <h2>A place of life</h2>
               <dl className="vivaria-definition">
                 <dt>
                   <dfn>Vivaria</dfn> <span>noun, plural</span>
@@ -240,14 +238,15 @@ export default function FieldNotes({ full = false }: { full?: boolean }) {
             </div>
             <div className="inspiration-copy">
               <p>
-                I grew up on Canada’s northwest coast in a family with a love of
+                I grew up on Canada’s Northwest coast in a family with a love of
                 natural history. My mother is a biologist, and I learned early
                 to look closely at the small things around me.
               </p>
               <p>
-                I still stop to photograph the curl of a fern, the overlapping
-                caps of mushrooms or the tiny hollows in a rock. Later, when I’m
-                drawing, I often find those same patterns coming out of my pen.
+                My eye is always pulled to the perfect curl of a fern, the neat
+                overlap of crowded mushroom caps, or the trippy repeating
+                hollows in eroding sandstone. Later, when I’m drawing, I often
+                find those same patterns coming out of my pen.
               </p>
             </div>
           </div>

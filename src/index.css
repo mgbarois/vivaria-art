@@ -575,3 +575,33 @@ img[data-loading="true"] { opacity: 0; }
 }
 @keyframes photo-loading { from { background-position: 100% 0; } to { background-position: 0 0; } }
 @media (prefers-reduced-motion: reduce) { img[data-loading] { transition: none; } }
+
+.instagram-link, .header-links { display: inline-flex; align-items: center; gap: 9px; }
+.instagram-link { color: inherit; min-height: 40px; }
+.instagram-link svg { width: 20px; height: 20px; }
+.header-links { flex-shrink: 0; white-space: nowrap; }
+.header-links .instagram-link { width: 40px; justify-content: center; }
+.header-links svg { width: 23px; height: 23px; }
+footer .instagram-link { margin-bottom: 6px; }
+.studio-invitation {
+  margin-top: 40px;
+  padding-top: 34px;
+  border-top: 1px solid #92502d45;
+  text-align: center;
+}
+.studio-invitation h3 { font-size: clamp(26px, 3vw, 34px); font-style: italic; text-align: center; }
+#shop .studio-invitation p { margin: 10px auto; max-width: 56ch; text-wrap: pretty; }
+#shop .studio-invitation a { color: #92502d; font-weight: 500; }
+@media (min-width: 851px) and (max-width: 980px) {
+  .bar nav { gap: 18px; }
+  .bar .store { padding-inline: 12px; }
+}
+@media (max-width: 850px) {
+  .header-links { margin-left: auto; gap: 5px; }
+}
+@media (max-width: 400px) {
+  .bar { gap: 8px; }
+  .bar img { width: min(26vw, 98px); }
+  .bar .store { padding-inline: 8px; font-size: 14px; }
+  .header-links { gap: 1px; }
+}

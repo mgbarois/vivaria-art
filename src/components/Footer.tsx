@@ -1,3 +1,4 @@
+import InstagramLink from './InstagramLink'
 function Footer() {
   return (
     <footer
@@ -7,6 +8,7 @@ function Footer() {
       {/* <div className="bookplate" aria-hidden="true">
         <span className="bookplate-logo" />
       </div> */}
+      <InstagramLink />
       <p>
         © {new Date().getFullYear()} Vivaria Art &amp; Designs by Madeleine
         Barois
