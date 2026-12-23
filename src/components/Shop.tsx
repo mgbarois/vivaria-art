@@ -1,4 +1,4 @@
-import InstagramLink from "./InstagramLink";
+// import InstagramLink from "./InstagramLink";
 import ListingLink from "./ListingLink";
 import FilterMenu from "./FilterMenu";
 import ProductPhotos from "./ProductPhotos";
