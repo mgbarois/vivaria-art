@@ -379,30 +379,26 @@ h3{font-size:21px}
   scroll-snap-align: start;
   outline-offset: -4px;
 }
+.photo-slide { cursor: pointer; }
 .photo-arrow {
   position: absolute;
   top: 50%;
   transform: translateY(-50%);
   display: grid;
   place-items: center;
-  width: 40px;
-  height: 40px;
+  width: 44px;
+  height: 44px;
   cursor: pointer;
-  border-radius: 50%;
-  color: #112f29bb;
+  color: rgb(255 255 255 / 76%);
 }
-.photo-arrow.previous { left: 1%; }
-.photo-arrow.next { right: 1%; }
-.photo-arrow::before {
-  content: '';
-  position: absolute;
-  inset: 7px;
-  z-index: -1;
-  border-radius: 50%;
-  background: #fffaf09c;
+.photo-arrow.previous { left: 0; }
+.photo-arrow.next { right: 0; }
+.photo-arrow svg {
+  width: 32px;
+  height: 32px;
+  filter: drop-shadow(0 1px 2px #112f2999);
 }
-.photo-arrow:is(:hover, :focus-visible) { color: var(--green); }
-.photo-arrow:is(:hover, :focus-visible)::before { background: var(--cream); }
+.photo-arrow:is(:hover, :focus-visible) { color: white; }
 
 .sold-badge {
   position: absolute;
@@ -533,9 +529,7 @@ h3{font-size:21px}
 }
 
 @media (max-width: 700px) {
-  /* Keep the full 40px tap area around the smaller chevrons. */
-  .photo-arrow::before { inset: 10px; background: #fffaf080; }
-  .photo-arrow svg { width: 13px; height: 13px; }
+  .photo-arrow svg { width: 26px; height: 26px; }
   .photo-position {
     bottom: 5px;
     padding: 1px 6px;
